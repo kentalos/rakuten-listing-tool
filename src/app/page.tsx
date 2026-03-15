@@ -193,6 +193,11 @@ export default function Home() {
               </p>
             </div>
             <div className="flex space-x-2">
+              <Link href="/seo-tool">
+                <Button variant="outline">
+                  SEO最適化 →
+                </Button>
+              </Link>
               <Link href="/lp-scorer">
                 <Button variant="outline">
                   LP採点器 →
